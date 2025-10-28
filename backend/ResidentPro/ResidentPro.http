@@ -1,0 +1,6 @@
+@ResidentPro_HostAddress = http://localhost:5189
+
+GET {{ResidentPro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,151 @@
+## ================================================
+## .gitignore para proyectos ASP.NET Core / .NET API
+## ================================================
+
+# Archivos generados por Visual Studio
+.vs/
+.vscode/
+.idea/
+
+# Binarios de compilación
+bin/
+obj/
+out/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+# Publicaciones
+publish/
+*.publishsettings
+
+# Configuración del usuario en Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de caché de VS, Rider o VS Code
+*.cache
+*.csproj.user
+*.rsuser
+*.sln.ide
+*.pidb
+*.svclog
+*.scc
+
+# Archivos de respaldo o temporales
+*.tmp
+*.bak
+*.log
+*.ncb
+*.opendb
+*.dbmdl
+*.orig
+*.rej
+*.diff
+*.patch
+*.DS_Store
+Thumbs.db
+
+# Configuración de Rider
+.idea/
+*.DotSettings.user
+
+# Paquetes NuGet (no se suben al repo)
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+!packages/build/
+!packages/repositories.config
+
+# Archivos generados por la CLI de .NET
+project.lock.json
+artifacts/
+TestResults/
+CoverageResults/
+*.coverage
+*.coveragexml
+*.trx
+*.testsettings
+*.runsettings
+
+# Archivos de configuración local o secretos
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+*.key
+*.pfx
+*.cer
+*.pem
+
+# Certificados de desarrollo
+*.p12
+*.crt
+*.csr
+
+# Archivos del entorno
+.env
+.env.*
+
+# Archivos de Docker
+docker-compose.override.yml
+**/Dockerfile.*
+**/docker-compose*.yml
+!.dockerignore
+
+# Archivos generados por herramientas externas
+node_modules/
+dist/
+wwwroot/
+coverage/
+coverage-report/
+bower_components/
+typings/
+yarn.lock
+package-lock.json
+
+# Archivos de Azure y configuraciones locales
+.publish/
+.azure/
+*.azurePubxml
+*.pubxml
+*.pubxml.user
+*.publishproj
+
+# Logs del sistema y depuración
+*.log
+*.tlog
+*.err
+*.out
+
+# Archivos de migraciones temporales de EF
+Migrations/*Designer.cs
+Migrations/*.sql
+Migrations/*.json
+Migrations/__EFMigrationsHistory*
+
+# Configuración de LaunchSettings (opcional)
+# Si es específica de tu entorno, ignórala:
+# Properties/launchSettings.json
+
+# Otros archivos locales
+*.iml
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# Backups y reportes temporales
+backup/
+reports/
+debug/
+temp/
+tmp/
+
+# ================================================
+# Fin del archivo .gitignore
+# ================================================

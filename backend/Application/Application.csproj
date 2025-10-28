@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\Announcements\Commands\" />
+    <Folder Include="Features\Announcements\Queries\" />
+    <Folder Include="UseCases\File\Queries\Handlers\" />
+    <Folder Include="UseCases\Message\Commands\Handlers\" />
+    <Folder Include="UseCases\Message\Queries\Handlers\" />
+    <Folder Include="UseCases\ReadConfirmation\Commands\Handlers\" />
+    <Folder Include="UseCases\ReadConfirmation\Queries\Handlers\" />
+    <Folder Include="UseCases\Role\Commands\Handlers\" />
+    <Folder Include="UseCases\Role\Queries\Handlers\" />
+    <Folder Include="UseCases\User\Commands\Handlers\" />
+    <Folder Include="UseCases\User\Queries\Handlers\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    <PackageReference Include="MediatR" Version="13.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Features" Version="5.0.17" />
+  </ItemGroup>
+
+</Project>
